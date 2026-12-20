@@ -1105,6 +1105,11 @@
 .landing-footer-links a {
   font-size: 12px;
   color: #8a92a6;
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 8px;
 }
 .landing-footer-links a:hover {
   color: #f5f5f0;
