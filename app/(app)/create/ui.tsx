@@ -9,7 +9,7 @@ export const buttonClassName =
   "inline-flex items-center justify-center rounded-lg text-sm font-medium transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-soft focus-visible:ring-offset-2 focus-visible:ring-offset-surface-page disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:scale-100";
 
 /** Text-style "+ Add …" button used above each list. */
-export const addButtonClassName = `${buttonClassName} text-accent-soft hover:text-accent-soft-hover rounded-sm px-0 py-0 active:scale-95`;
+export const addButtonClassName = `${buttonClassName} text-accent-soft hover:text-accent-soft-hover rounded-sm px-0 py-0 min-h-[44px] min-w-[44px] active:scale-95`;
 
 /** The ✕ button beside each list row. */
 export const removeButtonClassName = `${buttonClassName} text-danger-soft hover:text-danger-soft-hover shrink-0 rounded-sm min-h-[44px] min-w-[44px] px-2 py-2 active:scale-95`;
